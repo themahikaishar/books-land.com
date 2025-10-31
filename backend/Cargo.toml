@@ -1,0 +1,24 @@
+[package]
+name = "backend"
+version = "0.1.0"
+authors = ["themahikaishar <themahikaishar@gmail.com>"]
+description = ""
+edition = "2021"
+
+[workspace]
+resolver = "1"
+
+[dependencies]
+anyhow = "1.0.93"
+async-trait = "0.1.83"
+axum = "0.7.7"
+httpc-test = "0.1.10"
+hyper = { version = "1.5.0", features = ["server"] }
+lazy-regex = "3.3.0"
+reqwest = "0.12.9"
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = "1.0.132"
+sqlx = { version = "0.8.2", features = ["mysql", "runtime-tokio"] }
+tokio = { version = "1.41.1", features = ["full"] }
+tower = { version = "0.5.1", features = ["buffer", "log", "tokio"] }
+tower-cookies = "0.10.0"
